@@ -1,0 +1,10 @@
+pandas>=1.5
+numpy>=1.23
+matplotlib>=3.6
+seaborn>=0.12
+textblob>=0.17
+scikit-learn>=1.2
+# Notebook execution (optional, only needed to run the .ipynb)
+jupyter
+nbformat
+nbconvert

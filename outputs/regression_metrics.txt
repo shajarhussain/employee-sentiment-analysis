@@ -1,0 +1,5 @@
+R2=0.4645
+MAE=1.5731
+RMSE=2.3805
+coefficients={'msg_count': np.float64(0.3939), 'avg_word_count': np.float64(-0.0006), 'total_words': np.float64(0.0008), 'avg_char_count': np.float64(0.0003), 'avg_subjectivity': np.float64(2.7735)}
+intercept=-0.7870
